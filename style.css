@@ -22,7 +22,7 @@ h1 {
     color: #1a791a;
     font-size: 60px;
 }
-.Home ul{
+.home ul{
     display: flex;
     justify-content: center;
     gap: 30px;
@@ -41,7 +41,7 @@ h1 {
     object-fit: cover;
 }
 
-.CONCEPT-img {
+.concept-img {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -51,7 +51,7 @@ h1 {
 }
 
 
-.Flowers img {
+.flowers img {
     width: 300px;
 }
 
@@ -82,19 +82,19 @@ h2 {
     
 }
 
-.Flowers-wrapper {
+.flowers-wrapper {
     display: flex;
     justify-content: space-evenly;
     margin: 0 auto 60px;
 
 }
 
-.Flowers-wrapper p {
+.flowers-wrapper p {
     font-size: 25px;
     margin: 5px;
 }
 
-.Flowers-wrapper img {
+.flowers-wrapper img {
     width: 300px;
     height: 200px;
     object-fit: cover;
@@ -108,40 +108,29 @@ h2 {
     margin-bottom: 50px;
 }
 
-.Access {
+.access {
+    text-align: center;
+}
+
+.access-wrapper {
+    display: flex;
     justify-content: center;
-    align-items: flex-start;
+    align-items: center;
     gap: 40px;
-    text-align:center;
 }
 
-.Access-wrapper{
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    align-items:flex-start;
-}
-
-.Access-text {
-
+.access-text {
     background-color: #e4cfe6;
-    padding: 20px;
-
+    padding: 40px 24px;
+    margin-top: 45px;
     line-height: 2;
     text-align: left;
     font-size: 18px;
-
     width: 300px;
 }
 
-.Map {
-    background-color: #ccd389;
-    text-align: center;
-    padding: 20px;
-}
 
-
-.SNS-img {
+.sns-img {
     display: flex;
     justify-content: center;
     gap: 30px;
@@ -179,7 +168,7 @@ a {
 }
 
 
-.Contact {
+.contact {
     display: block;
 }
 
@@ -191,7 +180,7 @@ a {
     text-decoration:none;
 }
 
-.Contact h2 {
+.contact h2 {
     display: block;
 }
 

@@ -301,6 +301,24 @@ a {
         font-size: 13px;
     }
 
+     .concept-img{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .concept-img img{
+        width: 90px;
+        height: auto;
+    }
+
+    .concept-img h2{
+        font-size: 24px;
+        margin: 0;
+        text-align: center;
+    }
+
     .flowers-wrapper {
         display: flex;
         flex-direction: column;
@@ -370,4 +388,12 @@ a {
     footer {
         font-size: 11px;
     }
+
+    footer img {
+        width: 70%;
+        max-width: 320px;
+        height: auto;
+        margin: 0 auto 30px;
+    }
+
 }
